@@ -44,6 +44,9 @@ a{color:inherit}
 .on .w{clip-path:inset(0 0 0 0)}
 .on [style*="--t"]{transition-delay:calc(var(--t)*1ms)}
 .on [style*="--t"]>*{transition-delay:calc(var(--t)*1ms)}
+h2.d{font-size:84px!important;line-height:.95}
+h2.d .s{font-size:1.1em!important;line-height:.9}
+.cover h2.d,.riw h2.d,.end h2.d{font-size:200px!important}
 .glow{color:var(--pink);text-shadow:0 0 38px rgba(232,30,102,.55)}
 .static *,.static *::after,.static *::before{transition:none!important;animation:none!important}
 #wipe{position:fixed;inset:0;z-index:4;pointer-events:none;display:grid;place-items:center;background:linear-gradient(100deg,var(--crim),#ff3d84 60%,var(--vio));transform:scaleX(0);transform-origin:left}
@@ -105,8 +108,9 @@ a{color:inherit}
 
 <!-- 1 CAPA -->
 <style>
-.cover .big{font-size:300px;margin-top:10px}
-.cover .big .s{font-size:300px;color:var(--pink);letter-spacing:-.02em;margin-left:-.06em}
+.cover .big{font-size:280px;margin-top:10px}
+.cover .big .s{font-size:1.06em!important}
+.cover .big .s{color:var(--pink);letter-spacing:-.02em;margin-left:-.06em}
 .cover .sub{display:flex;justify-content:space-between;align-items:center;gap:60px;margin-top:40px;border-top:1px solid var(--line);padding-top:30px}
 .cover .sub p{margin:0;font-size:28px;max-width:760px;color:var(--mute);line-height:1.35}
 .cover .sub p b{color:var(--ink);font-weight:600}
@@ -130,14 +134,14 @@ a{color:inherit}
 
 <!-- 2 QUEM -->
 <style>
-.who{display:grid;grid-template-columns:1.1fr 1fr;gap:110px;align-items:center;height:100%}
-.who h2{font-size:150px;margin:28px 0 0}
-.who h2 .s{color:var(--pink);font-size:148px}
-.who ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:110px;align-items:start}
+.who h2{margin:24px 0 0}
+.who h2 .s{color:var(--pink)}
+.who ul{list-style:none;margin:62px 0 0;padding:0;border-top:1px solid var(--line)}
 .who li{display:grid;grid-template-columns:240px 1fr;gap:30px;padding:22px 0;align-items:baseline;border-bottom:1px solid var(--line);font-size:26px;line-height:1.3}
 .who li span{color:var(--mute);font-size:19px}
 .who li b{font-weight:600}
-.who .q{margin-top:44px;font:italic 400 46px/1.15 "Instrument Serif";color:var(--hot);max-width:760px}
+.who .q{margin-top:36px;font:italic 400 38px/1.2 "Instrument Serif";color:var(--hot);max-width:760px}
 </style>
 <section class="slide" data-t="Quem é AMD">
   <div class="who">
@@ -159,7 +163,7 @@ a{color:inherit}
 
 <!-- 3 NÚMEROS -->
 <style>
-.nums h2{font-size:124px;margin:24px 0 64px;max-width:1500px}
+.nums h2{margin:24px 0 64px}
 .nums h2 .s{color:var(--pink)}
 .ng{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
 .ng div{padding:40px 30px 0 0;border-right:1px solid var(--line);margin-right:30px}
@@ -167,14 +171,14 @@ a{color:inherit}
 .ng b{display:block;font:900 120px/1 "Archivo";font-stretch:70%;letter-spacing:-.03em;white-space:nowrap;height:120px}
 .ng .cur{font-size:.42em;margin-right:10px;vertical-align:.95em;color:var(--mute)}
 .ng div:first-child b{color:var(--pink);text-shadow:0 0 40px rgba(232,30,102,.45)}
-.ng span{display:block;margin-top:16px;font-size:22px;color:var(--mute);line-height:1.35}
+.ng span{display:block;margin-top:18px;font-size:20px;color:var(--mute);line-height:1.35;white-space:nowrap}
 .foot{margin-top:46px;font-size:16px;color:var(--mute)}
 </style>
 <section class="slide nums" data-t="Os números">
   <div class="k f" style="--t:100">Resultado consolidado</div>
   <h2 class="d"><span class="r" style="--t:150"><span>As matérias somaram</span></span><span class="r" style="--t:300"><span><span class="s">243 mil visitantes únicos</span></span></span></h2>
   <div class="ng">
-    <div class="f" style="--t:450"><b data-n="243482">0</b><span>visitantes únicos somados nos veículos</span></div>
+    <div class="f" style="--t:450"><b data-n="243482">0</b><span>visitantes únicos somados</span></div>
     <div class="f" style="--t:560"><b data-n="14">0</b><span>matérias publicadas em 12 veículos</span></div>
     <div class="f" style="--t:670"><b data-n="5">0</b><span>matérias em veículos Tier 1</span></div>
     <div class="f" style="--t:780"><b><small class="cur">R$</small><span data-n="353769" style="display:inline;margin:0;font:inherit;color:inherit">0</span></b><span>earned media total registrado</span></div>
@@ -185,7 +189,7 @@ a{color:inherit}
 
 <!-- 4 LINHA DO TEMPO -->
 <style>
-.tl h2{font-size:120px;margin:26px 0 60px}
+.tl h2{margin:24px 0 64px}
 .tl h2 .s{color:var(--pink)}
 .track{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:28px;padding-top:56px}
 .track::before{content:"";position:absolute;left:0;right:0;top:12px;height:2px;background:linear-gradient(90deg,var(--pink),var(--vio));transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease) .3s}
@@ -214,10 +218,10 @@ a{color:inherit}
 <!-- ARCO template styles -->
 <style>
 .arc{display:grid;grid-template-columns:640px 1fr;gap:100px;height:100%}
-.arc .n{font:900 220px/.8 "Archivo";font-stretch:65%;color:transparent;-webkit-text-stroke:2px var(--pink);opacity:.9}
-.arc h2{font-size:88px;margin:22px 0 22px}
+.arc .n{font:900 150px/.8 "Archivo";font-stretch:65%;color:transparent;-webkit-text-stroke:2px var(--pink);opacity:.9}
+.arc h2{margin:22px 0 24px}
 .arc h2 .s{color:var(--pink)}
-.arc .lead{font-size:26px;color:var(--mute);line-height:1.4;margin:0}
+.arc .lead{font-size:22px;color:var(--mute);line-height:1.4;margin:0}
 .arc .tot{margin-top:40px;display:flex;gap:44px}
 .arc .tot b{display:block;font:900 64px/1 "Archivo";font-stretch:72%}
 .arc .tot span{font-size:17px;color:var(--mute)}
@@ -305,7 +309,7 @@ a{color:inherit}
 
 <!-- 10 RANKING -->
 <style>
-.rk h2{font-size:84px;margin:18px 0 30px}
+.rk h2{margin:24px 0 30px}
 .rk h2 .s{color:var(--pink)}
 .bars{display:grid;gap:9px}
 .bar{display:grid;grid-template-columns:220px 1fr 120px;gap:22px;align-items:center;font-size:18px}
@@ -331,11 +335,11 @@ a{color:inherit}
 <!-- 11 TIERS + MÊS -->
 <style>
 .tier{display:grid;grid-template-columns:1fr 1fr;gap:110px;height:100%}
-.tier h2{font-size:110px;margin:26px 0 40px}
+.tier h2{margin:24px 0 36px}
 .tier h2 .s{color:var(--pink)}
-.tier p{font-size:24px;color:var(--mute);line-height:1.45;margin:0;max-width:720px}
+.tier p{font-size:22px;color:var(--mute);line-height:1.45;margin:0;max-width:720px}
 .tier p b{color:var(--ink);font-weight:600}
-.stk{display:flex;height:96px;border-radius:14px;overflow:hidden;margin:56px 0 18px}
+.stk{display:flex;height:96px;border-radius:14px;overflow:hidden;margin:0 0 18px}
 .stk div{height:100%;display:flex;align-items:center;padding-left:18px;font:900 34px "Archivo";font-stretch:75%;transform:scaleY(0);transform-origin:bottom;transition:transform .9s var(--ease)}
 .on .stk div{transform:none}
 .tlist{display:grid;gap:0;border-top:1px solid var(--line)}
@@ -361,7 +365,7 @@ a{color:inherit}
         <div class="f" style="--t:760"><em>Novembro</em><b>180.567</b><span>10 matérias</span></div>
       </div>
     </div>
-    <div style="padding-top:120px">
+    <div style="padding-top:62px">
       <div class="stk">
         <div style="flex:133978;background:var(--pink);color:#12060b;--t:400;transition-delay:.4s">55%</div>
         <div style="flex:102808;background:var(--vio);color:#0c0614;transition-delay:.55s">42%</div>
@@ -379,7 +383,7 @@ a{color:inherit}
 
 <!-- 12 CLIPPING COMPLETO -->
 <style>
-.cl h2{font-size:76px;margin:16px 0 22px}
+.cl h2{margin:24px 0 26px}
 .cl h2 .s{color:var(--pink)}
 .tb{width:100%;border-collapse:collapse;font-size:16px}
 .tb th{text-align:left;font:600 14px "Inter Tight";color:var(--mute);padding:0 12px 10px 0;border-bottom:1px solid var(--line)}
@@ -404,7 +408,7 @@ a{color:inherit}
 <!-- 13 RIW -->
 <style>
 .riw{display:grid;place-content:center;height:100%;text-align:center}
-.riw h2{font-size:190px;margin:30px 0 26px}
+.riw h2{margin:30px 0 30px}
 .riw h2 .s{color:var(--pink)}
 .riw p{font-size:28px;color:var(--mute);max-width:980px;margin:0 auto 46px;line-height:1.4}
 .riw a{justify-self:center;display:inline-flex;gap:14px;align-items:center;padding:22px 38px;border-radius:99px;border:1.5px solid var(--pink);font:600 24px "Inter Tight";text-decoration:none;box-shadow:0 0 40px rgba(232,30,102,.25);transition:background .4s}
@@ -423,12 +427,12 @@ a{color:inherit}
 
 <!-- 14 LEITURA CONNECT -->
 <style>
-.rd h2{font-size:110px;margin:24px 0 54px}
+.rd h2{margin:24px 0 64px}
 .rd h2 .s{color:var(--pink)}
 .ins{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
 .ins div{border-top:2px solid var(--pink);padding-top:28px}
 .ins h3{font:900 42px/1 "Archivo";font-stretch:74%;margin:0 0 18px;min-height:2em}
-.ins p{margin:0;font-size:21px;color:var(--mute);line-height:1.45}
+.ins p{margin:0;font-size:24px;color:var(--mute);line-height:1.45}
 .ins p b{color:var(--ink);font-weight:600}
 </style>
 <section class="slide rd" data-t="Leitura Almaz Connect">
@@ -445,8 +449,8 @@ a{color:inherit}
 <!-- 15 FIM -->
 <style>
 .end{display:grid;place-content:center;height:100%}
-.end h2{font-size:250px;margin:0;line-height:.86}
-.end h2 .s{color:var(--pink);font-size:240px}
+.end h2{margin:0}
+.end h2 .s{color:var(--pink)}
 .end p{margin:56px 0 0;font-size:26px;color:var(--mute);display:flex;gap:40px}
 .end p b{color:var(--ink);font-weight:600}
 </style>
